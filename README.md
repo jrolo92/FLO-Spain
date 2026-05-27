@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Flo Spain 👜
 
-## Getting Started
+E-commerce premium de artículos artesanales de piel de Ubrique (España). Esta plataforma está diseñada como una aplicación web moderna, rápida y segura, utilizando renderizado en el servidor para ofrecer una experiencia de usuario óptima.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🛠️ Stack Tecnológico
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+* **Frontend:** [Next.js](https://nextjs.org/) (App Router, Server Components).
+* **Estilos:** [Tailwind CSS v4](https://tailwindcss.com/) (Configuración unificada en CSS nativo).
+* **Base de Datos y Autenticación:** [Supabase](https://supabase.com/) (PostgreSQL cloud).
+* **Gestión de Temas:** `next-themes` y `lucide-react`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Características Implementadas
 
-## Learn More
+* **Server-Side Rendering (SSR):** Las páginas se pre-renderizan en el servidor, consumiendo datos directamente de la base de datos, lo que garantiza tiempos de carga mínimos y un SEO excelente.
+* **Arquitectura de Seguridad Robusta:** Base de datos securizada mediante políticas **RLS (Row Level Security)** en PostgreSQL, garantizando accesos controlados por roles.
+* **Modo Claro / Oscuro Nativo:** Selector de tema global que sincroniza la apariencia con las variantes `dark:` de Tailwind v4 y persiste la preferencia del usuario en `localStorage` sin parpadeos de hidratación.
+* **Enrutamiento Dinámico:** Estructura modular de páginas (`/catalogo`, `/carrito`) utilizando el sistema de carpetas nativo de Next.js.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📂 Estructura del Proyecto
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+src/
+├── app/                  # Enrutamiento y Páginas (Server Components)
+│   ├── catalogo/         # Vista del catálogo de productos
+│   ├── carrito/          # Vista de la cesta de la compra
+│   ├── layout.tsx        # Layout global (Inyección de Header, Footer y Contexto)
+│   ├── page.tsx          # Página de inicio con hidratación de datos
+│   └── globals.css       # Directivas de Tailwind v4 y variantes oscuras
+├── components/           # Componentes modulares y Client Components
+│   ├── Header.tsx        # Barra de navegación superior
+│   ├── Footer.tsx        # Pie de página
+│   ├── ThemeProvider.tsx # Contexto de React para control de apariencia
+│   └── ThemeToggle.tsx   # Interruptor interactivo de Sol/Luna
+└── lib/                  # Clientes de configuración y conexión (Supabase)
