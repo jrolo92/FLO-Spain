@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Le indicamos a Tailwind v4 que use la clase .dark del html para activar el modo oscuro */
+/* Le indicamos a tailwind que use la clase dark del html para activar el modo oscuro */
 @variant dark (&:where(.dark, .dark *));
 
 :root {

@@ -8,7 +8,7 @@ export default function Header() {
         <header className="w-full border-b border-zinc-900 bg-black sticky top-0 z-50">
             {/* Degradado */}
             {/* className="w-full border-b border-zinc-400/50 bg-zinc-900/50 backdrop-blur sticky top-0 z-50" */}
-            <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
                 {/* Logo provisional */}
                 <Link href="/" className="font-bold text-lg tracking-wider text-zinc-200 uppercase">
                 Flo Spain

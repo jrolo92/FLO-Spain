@@ -6,7 +6,7 @@
 - Conectamos con los datos: carpeta lib
 - Creamos componentes (header, footer) y páginas principales (catalogo, carrito).
 - Implantación de temas: modo claro y oscuro con Tailwind
-    - Instalamos el paquete de gestión de temas: npm install next-themes lucide-react ( esto último para obtener iconos de sol y luna)
+    - Instalamos el paquete de gestión de temas e iconos vectoriales: npm install next-themes lucide-react 
 
 Estructura de carpetas inicial: 
 ```

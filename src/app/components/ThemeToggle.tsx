@@ -5,7 +5,18 @@ import { useEffect, useState } from "react"
 import { Sun, Moon } from "lucide-react"
 
 export default function ThemeToggle() {
+
+    // 1. Guardamos el objeto completo que devuelve el Hook
+    // const resultado = useTheme(); 
+
+    // 2. Accedemos a sus propiedades usando la nomenclatura del punto (.)
+    // const theme = resultado.theme;
+    // const setTheme = resultado.setTheme;
+
+    // 3. Todo esto se puede hacer usando object destructuring en una sola línea
     const { theme, setTheme } = useTheme();
+
+    // Destructuración de array
     const [mounted, setMounted] = useState(false);
 
     // Evitamos errores de sincronización (hydration) esperando a que el componente se monte en el cliente
